@@ -1,0 +1,50 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 50px;
+}
+
+.card-produto {
+    display: inline-block;
+    background: #fff;
+    width: 260px;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: .3s;
+}
+
+.card-produto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.card-produto img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card-produto .preco {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0a845d;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    background: #0a845d;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #066942;
+}
